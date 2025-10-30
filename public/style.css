@@ -1,0 +1,523 @@
+/* Add styles here */
+.budgetBody {
+    display: flex;
+    height: 80vh;
+    overflow: hidden;
+    gap: 20px;
+}
+
+#summary {
+    background-color: rgba(0, 255, 255, 0.781);
+    border-color: blue;
+    width: 40%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+#savings {
+    background-color: rgb(204, 250, 136);
+    border-color: green;
+    width: 30%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+#expenses {
+    background-color: pink;
+    border-color: red;
+    width: 30%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+
+}
+
+
+#savingsContent {
+    overflow-y: auto;
+    flex-grow: 1;
+    min-height: 0
+}
+
+#expensesContent {
+    overflow-y: auto;
+    flex-grow: 1;
+    min-height: 0
+}
+
+#summaryContent {
+    overflow-y: auto;
+    flex-grow: 1;
+    min-height: 0
+}
+
+
+
+
+
+body {
+font-family: Verdana, monospace; /* Example: Arial, with a generic sans-serif fallback */
+}
+
+div {
+    border-radius: 15px;
+}
+
+
+
+
+
+/* Styles for the Modal Overlay */
+.popup {
+    /* Fixed position covers the entire viewport */
+    position: fixed;
+    z-index: 1000; /* Ensure it's on top of other content */
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    overflow: auto; /* Enable scrolling if content is too long */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity for background dimming */
+    display: none; /* Crucially, it starts hidden */
+}
+
+/* Styles for the Content Box */
+.popup-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* 15% from the top and centered horizontally */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less depending on your design */
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+
+
+
+
+
+
+
+/* Container for each savings entry */
+.entry {
+border: 0px solid rgb(182, 182, 182);
+padding: 10px;
+margin: 10px 0;
+border-radius: 5px;
+/*background-color: greenyellow;*/
+}
+
+/* Flex container for title and amount */
+.title-amount-container {
+display: flex;
+justify-content: space-between; /* Push the title to the left and amount to the right */
+align-items: center;  /* Align the text vertically */
+}
+
+/* Styling for the title (name) */
+.title-amount-container h3 {
+margin: 0;
+}
+
+/* Styling for the amount */
+.title-amount-container h3:nth-child(2) {
+text-align: right;
+}
+
+/* Flex container for title and amount */
+.dateDeleteContainer {
+display: flex;
+justify-content: space-between; /* Push the title to the left and amount to the right */
+align-items: center;  /* Align the text vertically */
+}
+
+/* Styling for the title (name) */
+.dateDeleteContainer h3 {
+margin: 0;
+}
+
+/* Styling for the amount */
+.dateDeleteContainer h3:nth-child(2) {
+text-align: right;
+}
+
+.savingsItem {
+    color: #2d8f2d; /* You can style the amount with any color you like */
+}
+
+.expensesItem {
+    color: #ba2f2f; /* You can style the amount with any color you like */
+}
+
+/* Styling for the date */
+.entry p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #777;
+}
+
+
+#savingsTotalContent {
+    align-self: flex-end;  /* Align this element to the right */
+    margin-top: 10px; /* Optional: Add some spacing above */
+    font-size: 30px;
+    color: #2d8f2d;
+    font-weight: bold;
+
+}
+
+#addSavingsPopupButton {
+    margin-top: 10px; /* Optional: Space between button and content */
+    border-radius: 20px;
+    border-width: 0px;
+    font-size: 20px;
+    background-color: white;
+    height: 35px;
+
+}
+
+#addSavingsPopupButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: rgb(204, 250, 136); /* Darker background color */
+}
+
+#expensesTotalContent {
+    align-self: flex-end;  /* Align this element to the right */
+    margin-top: 10px; /* Optional: Add some spacing above */
+    font-size: 30px;
+    color: #ba2f2f;
+    font-weight: bold;
+
+}
+
+#addExpensesPopupButton {
+    margin-top: 10px; /* Optional: Space between button and content */
+    border-radius: 5px;
+    border-radius: 20px;
+    border-width: 0px;
+    font-size: 20px;
+    background-color: white;
+    height: 35px;
+}
+
+#addExpensesPopupButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: pink; /* Darker background color */
+}
+
+.savingsTotalSummaryContent {
+    align-self: flex-end;  /* Align this element to the right */
+    margin-top: 10px; /* Optional: Add some spacing above */
+    font-size: 60px;
+    color: #2d8f2d;
+    font-weight: bold;
+}
+
+.expensesTotalSummaryContent {
+    align-self: flex-end;  /* Align this element to the right */
+    margin-top: 10px; /* Optional: Add some spacing above */
+    font-size: 60px;
+    color: #ba2f2f;
+    font-weight: bold;
+
+}
+
+#summaryTitle {
+    display: inline;
+    float: left;
+    font-size: 30px;
+}
+
+
+#filterByDateButton {
+    margin-top: 0px; /* Optional: Space between button and content */
+    border-radius: 5px;
+    border-radius: 20px;
+    border-width: 0px;
+    font-size: 20px;
+    background-color: white;
+    height: 30px;
+}
+
+#filterByDateButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: aqua; /* Darker background color */
+}
+
+#dateRangeFrom {
+    display: flex;
+    padding-right: 20px;
+    align-items: center;
+}
+#dateRangeTo {
+    display: flex;
+    padding-right: 20px;
+    align-items: center;
+}
+
+.dateRangeFilterLabels {
+    padding-right: 5px;
+}
+
+#dateRange {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+#logoutButton {
+    border-radius: 20px;
+    border-width: 1px;
+    font-size: 20px;
+    background-color: rgb(236, 233, 233);
+    height: 30px;
+    color: red;
+    border-color: black;
+    width: 100px;
+}
+
+#logoutButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: red; /* Darker background color */
+    color: rgb(236, 233, 233);
+}
+
+#loginBody {
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    align-items: center; /* Center horizontally */
+    justify-content: center; /* Center vertically */
+    height: 100%; /* Ensure the body takes up 80% of the viewport height */
+    gap: 20px; /* Add some space between sections */
+}
+
+#introduction {
+    text-align: center;
+    font-size: 24px;
+    width: 80%;
+    color:rgb(0, 170, 255)
+}
+
+
+#loginContent {
+    /* position: absolute;  <- Removed */
+    background-color: rgba(0, 255, 255, 0.39);
+    width: 25%;
+    
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: 20px;
+}
+#loginButton {
+    border-radius: 20px;
+    border-width: 1px;
+    font-size: 20px;
+    background-color: rgb(35, 181, 253);
+    height: 30px;
+    color: white;
+    border-color: black;
+    width: 100%;
+    margin-top: 30px;
+    align-self: stretch;
+}
+
+#loginButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: rgb(0, 141, 211); /* Darker background color */
+    color: rgb(236, 233, 233);
+}
+
+#loginButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: rgb(0, 141, 211); /* Darker background color */
+    color: rgb(236, 233, 233);
+}
+
+
+#gotoSignupButton {
+    border-radius: 20px;
+    border-width: 1px;
+    font-size: 15px;
+    background-color: rgb(35, 181, 253);
+    height: 25px;
+    color: white;
+    border-color: black;
+    width: 70px;
+}
+
+#gotoSignupButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: rgb(0, 141, 211); /* Darker background color */
+    color: rgb(236, 233, 233);
+}
+
+#loginTitle {
+    width: 50%; /* Or any specific width */
+    margin: 0 auto;
+    text-align: center;
+    font-size: 35px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #f0f8ff; /* light blue tone */
+    box-sizing: border-box;
+}
+
+input[type="date"] {
+    width: 100%;
+    padding: 7px;
+    font-size: 13px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #f0f8ff; /* light blue tone */
+    box-sizing: border-box;
+}
+
+.popupButtonsSave {
+    margin-top: 20px; /* Optional: Space between button and content */
+    border-radius: 5px;
+    border-radius: 20px;
+    border-width: 0px;
+    font-size: 20px;
+    background-color: rgb(35, 181, 253);
+    height: 30px;
+    color: white;
+}
+
+.popupButtonsSave:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: gray; /* Darker background color */
+}
+
+.popupButtonsCancel {
+    margin-top: 20px; /* Optional: Space between button and content */
+    border-radius: 5px;
+    border-radius: 20px;
+    border-width: 0px;
+    font-size: 20px;
+    background-color: lightgrey;
+    height: 30px;
+    color: black;
+}
+
+.popupButtonsCancel:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: gray; /* Darker background color */
+}
+
+
+
+
+
+
+#signupBody {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start; /* Center vertically but avoid overlap */
+    min-height: 100vh;
+    gap: 20px;
+}
+
+#introduction {
+    text-align: center;
+    font-size: 24px;
+    width: 80%;
+    margin-top: 20px;
+}
+
+#signupContent {
+    background-color: rgba(0, 255, 255, 0.39);
+    width: 25%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: 20px;
+    margin-top: 20px;  /* Ensure it doesn’t overlap */
+}
+
+#signupButton {
+    border-radius: 20px;
+    border-width: 1px;
+    font-size: 20px;
+    background-color: rgb(35, 181, 253);
+    height: 30px;
+    color: white;
+    border-color: black;
+    width: 100%;
+    margin-top: 30px;
+    align-self: stretch;
+}
+
+#signupButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: rgb(0, 141, 211); /* Darker background color */
+    color: rgb(236, 233, 233);
+}
+
+
+#gotoLoginButton {
+    border-radius: 20px;
+    border-width: 1px;
+    font-size: 15px;
+    background-color: rgb(35, 181, 253);
+    height: 25px;
+    color: white;
+    border-color: black;
+    width: 70px;
+}
+
+#gotoLoginButton:active {
+    transform: translateY(2px); /* Moves the button down slightly */
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.2); /* Reduces or removes shadow */
+    background-color: rgb(0, 141, 211); /* Darker background color */
+    color: rgb(236, 233, 233);
+}
+
+#signupTitle {
+    width: 50%; /* Or any specific width */
+    margin: 0 auto;
+    text-align: center;
+    font-size: 35px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background-color: #f0f8ff; /* light blue tone */
+    box-sizing: border-box;
+}

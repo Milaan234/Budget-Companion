@@ -1,0 +1,61 @@
+[debug] [2025-10-29T17:17:54.388Z] ----------------------------------------------------------------------
+[debug] [2025-10-29T17:17:54.392Z] Command:       /nix/store/ws50yvm6vzlzf7jzz6n7xh4szddrack1-nodejs-20.19.1/bin/node /nix/store/i78h9v2gl6qg2w9646hi06syn3hbv4kj-firebase-tools-14.19.1/lib/node_modules/firebase-tools/lib/bin/firebase.js init
+[debug] [2025-10-29T17:17:54.393Z] CLI Version:   14.19.1
+[debug] [2025-10-29T17:17:54.393Z] Platform:      linux
+[debug] [2025-10-29T17:17:54.393Z] Node Version:  v20.19.1
+[debug] [2025-10-29T17:17:54.393Z] Time:          Wed Oct 29 2025 17:17:54 GMT+0000 (Coordinated Universal Time)
+[debug] [2025-10-29T17:17:54.393Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-29T17:17:54.396Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2025-10-29T17:17:54.454Z] No OAuth tokens found
+[debug] [2025-10-29T17:17:54.455Z] No OAuth tokens found
+[error] Failed to fetch Firebase Project from current Studio Workspace: Unable to refresh auth: not yet authenticated.
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /home/user/budget-app-upgraded
+
+[debug] [2025-10-29T17:17:54.642Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-10-29T17:17:54.643Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-10-29T17:18:15.668Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]
+[debug] [2025-10-29T17:18:58.388Z] ----------------------------------------------------------------------
+[debug] [2025-10-29T17:18:58.391Z] Command:       /nix/store/ws50yvm6vzlzf7jzz6n7xh4szddrack1-nodejs-20.19.1/bin/node /nix/store/i78h9v2gl6qg2w9646hi06syn3hbv4kj-firebase-tools-14.19.1/lib/node_modules/firebase-tools/lib/bin/firebase.js init
+[debug] [2025-10-29T17:18:58.392Z] CLI Version:   14.19.1
+[debug] [2025-10-29T17:18:58.392Z] Platform:      linux
+[debug] [2025-10-29T17:18:58.393Z] Node Version:  v20.19.1
+[debug] [2025-10-29T17:18:58.393Z] Time:          Wed Oct 29 2025 17:18:58 GMT+0000 (Coordinated Universal Time)
+[debug] [2025-10-29T17:18:58.393Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-29T17:18:58.399Z] No OAuth tokens found
+[debug] [2025-10-29T17:18:58.400Z] No OAuth tokens found
+[error] Failed to fetch Firebase Project from current Studio Workspace: Unable to refresh auth: not yet authenticated.
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /home/user/budget-app-upgraded
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-10-29T17:19:08.772Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform","https://www.googleapis.com/auth/userinfo.email"]

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link href='/style.css' rel='stylesheet'>
+</head>
+<body style="background-color: azure;">
+  <div id="loginBody">
+    <div id="introduction">
+      <h1>Budget Companion</h1>
+      <h2>The All-in-One Budgeting Management Tool</h2>
+      <h3>Coming soon: AI Insights</h3>
+    </div>
+    <div id="loginContent">
+      <form id="loginForm">
+          <h2 id="loginTitle">Login</h2>
+          <h4>Email</h4>
+          <input type="text" id="email" placeholder="Email" required>
+          <h4>Password</h4>
+          <input type="password" id="password" placeholder="Password" required>
+          <button id="loginButton">Login</button>
+      </form>
+      <p style="font-size: 15px; margin-top: 30px">Don't have an account?</p>
+      <button id="gotoSignupButton">Sign up</button>
+    </div>
+  </div>
+
+  <script defer src="/scripts/firebase.js" type="module"></script>
+  <script defer src="/scripts/login.js" type="module"></script>
+</body>
+</html>

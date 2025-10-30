@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budgeting App</title>
+  <link href='/style.css' rel='stylesheet'>
+</head>
+<body style="background-color: azure;">
+    <div>
+      <h1 id="welcomeHeader">Welcome,</h1>
+    </div>
+    <div class="budgetBody">
+      <div id="summary">
+        <h2 id="summaryTitle">Overview</h2>
+        <div id="dateRange">
+          <div id="dateRangeFrom">
+            <div class="dateRangeFilterLabels">From:</div>
+            <input type="date" id="minDate" placeholder="Date">
+          </div>
+          <div id="dateRangeTo">
+            <div class="dateRangeFilterLabels">To:</div>
+            <input type="date" id="maxDate" placeholder="Date" >
+          </div>
+          <button id="filterByDateButton">&nbsp; Filter &nbsp;</button>
+        </div>
+        <div id="summaryContent" class="budgetContent"></div>
+        <div id="summaryTotalContent"></div>
+      </div>
+      <div id="savings">
+        <h2>Savings</h2>
+        <div id="savingsContent" class="budgetContent"></div>
+        <div id="savingsTotalContent"></div>
+
+        <button id="addSavingsPopupButton">Add savings</button>
+
+        <div class="popup" id="addSavingsPopup" style="display: none;">
+          <div class="popup-content">
+            <h2>Add Savings</h2>
+            <h4>Name</h4>
+            <input type="text" id="savingsName" placeholder="Name">
+            <h4>Amount</h4>
+            <input type="number" id="savingsAmount" placeholder="$">
+            <h4>Date</h4>
+            <input type="date" id="savingsDate" placeholder="Date">
+            <button id="cancelAddSavings" class="popupButtonsCancel">Cancel</button>
+            <button id="addSavings" class="popupButtonsSave">Save</button>
+          </div>
+        </div>
+        
+      </div>
+      <div id="expenses">
+
+        <h2>Expenses</h2>
+        <div id="expensesContent" class="budgetContent"></div>
+        <div id="expensesTotalContent"></div>
+
+
+        <button id="addExpensesPopupButton">Add expense</button>
+
+        <div class="popup" id="addExpensesPopup" style="display: none;">
+          <div class="popup-content">
+            <h2>Add Expenses</h2>
+            <h4>Name</h4>
+            <input type="text" id="expensesName" placeholder="Name">
+            <h4>Amount</h4>
+            <input type="number" id="expensesAmount" placeholder="$">
+            <h4>Date</h4>
+            <input type="date" id="expensesDate" placeholder="Date">
+            <button id="cancelAddExpenses" class="popupButtonsCancel">Cancel</button>
+            <button id="addExpenses" class="popupButtonsSave">Save</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div id="askAI">
+
+    </div>
+
+    <button id="logoutButton">Log out</button>
+  </div>
+
+  <script defer src="/scripts/firebase.js" type="module"></script>
+  <script defer src="/scripts/home.js" type="module"></script>
+</body>
+</html>
+
+
+
+
+
+
+        <!-- Goes inside class savings
+          <div class="popup" id="addSavingsPopup" >
+          <h2>Add Savings Item</h2>
+          <h4>Name</h4>
+          <input type="text" id="savingsName" placeholder="Name">
+          <h4>Amount</h4>
+          <input type="number" id="savingsAmount" placeholder="$">
+          <h4>Date</h4>
+          <input type="date" id="savingsDate" placeholder="Date">
+          <button id="addSavings">Save</button>
+        </div>
+        -->
